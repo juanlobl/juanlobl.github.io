@@ -2,7 +2,7 @@
 
 Personal website and portfolio showcasing my academic record, data engineering systems, and quantitative machine learning projects.
 
-🔗 **Live Site:** [https://jlopvs24.github.io](https://jlopvs24.github.io)
+🔗 **Live Site:** [https://juanlobl.github.io](https://juanlobl.github.io)
 
 ---
 
